@@ -1,0 +1,13 @@
+export { advertisingEligibilityDescription } from './advertising-eligibility';
+export { customPolicyDescription } from './custom-policy';
+export { fulfillmentPolicyDescription } from './fulfillment-policy';
+export { kycDescription } from './kyc';
+export { paymentPolicyDescription } from './payment-policy';
+export { paymentsProgramDescription } from './payments-program';
+export { onboardingDescription } from './onboarding';
+export { privilegeDescription } from './privilege';
+export { programDescription } from './program';
+export { rateTableDescription } from './rate-table';
+export { returnPolicyDescription } from './return-policy';
+export { salesTaxDescription } from './sales-tax';
+export { subscriptionDescription } from './subscription';
