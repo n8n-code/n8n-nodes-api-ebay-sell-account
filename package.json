@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-api-ebay-sell-account",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Account API configures eBay seller accounts, policies, and opt-in/out settings.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-api-ebay-sell-account",

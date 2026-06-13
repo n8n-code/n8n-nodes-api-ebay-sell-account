@@ -14,32 +14,32 @@ import { salesTaxDescription } from './resources/sales-tax';
 import { subscriptionDescription } from './resources/subscription';
 
 export class ApiEbaySellAccount implements INodeType {
-	description: INodeTypeDescription = {
-		displayName: 'API Ebay Sell Account',
-		name: 'N8nDevApiEbaySellAccount',
-		icon: { light: 'file:./api-ebay-sell-account.svg', dark: 'file:./api-ebay-sell-account.dark.svg' },
-		group: ['input'],
-		version: 1,
-		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Account API configures eBay seller accounts, policies, and opt-in/out settings.',
-		defaults: { name: 'API Ebay Sell Account' },
-		usableAsTool: true,
-		inputs: [NodeConnectionTypes.Main],
-		outputs: [NodeConnectionTypes.Main],
-		credentials: [
-			{
-				name: 'N8nDevApiEbaySellAccountApi',
-				required: true,
-			},
-		],
-		requestDefaults: {
-			baseURL: '={{\$credentials.url}}',
-			headers: {
-				Accept: 'application/json',
-				'Content-Type': 'application/json',
-			},
-		},
-		properties: [
+        description: INodeTypeDescription = {
+                displayName: 'API Ebay Sell Account',
+                name: 'N8nDevApiEbaySellAccount',
+                icon: { light: 'file:./api-ebay-sell-account.svg', dark: 'file:./api-ebay-sell-account.dark.svg' },
+                group: ['input'],
+                version: 1,
+                subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
+                description: 'Account API configures eBay seller accounts, policies, and opt-in/out settings.',
+                defaults: { name: 'API Ebay Sell Account' },
+                usableAsTool: true,
+                inputs: [NodeConnectionTypes.Main],
+                outputs: [NodeConnectionTypes.Main],
+                credentials: [
+                        {
+                                name: 'N8nDevApiEbaySellAccountApi',
+                                required: true,
+                        },
+                ],
+                requestDefaults: {
+                        baseURL: '={{\$credentials.url}}',
+                        headers: {
+                                Accept: 'application/json',
+                                'Content-Type': 'application/json',
+                        },
+                },
+                properties: [
 		{
 			"displayName": "Resource",
 			"name": "resource",
@@ -127,6 +127,6 @@ export class ApiEbaySellAccount implements INodeType {
 		...returnPolicyDescription,
 		...salesTaxDescription,
 		...subscriptionDescription
-		],
-	};
+                ],
+        };
 }
